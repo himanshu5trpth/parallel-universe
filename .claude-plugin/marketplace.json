@@ -1,0 +1,17 @@
+{
+  "name": "parallel-universe-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "metadata": {
+    "description": "Parallel Universe digital-twin sandbox plugin marketplace"
+  },
+  "plugins": [
+    {
+      "name": "parallel-universe",
+      "source": "./",
+      "description": "Try the change somewhere reality cannot get hurt. Mirror, certify fidelity, fork twin branches, replay workloads, and emit gated rollout checklists.",
+      "version": "0.1.0"
+    }
+  ]
+}

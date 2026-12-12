@@ -1,0 +1,23 @@
+{
+  "name": "parallel-universe",
+  "version": "0.1.0",
+  "description": "Try the change somewhere reality cannot get hurt. Neurosymbolic digital-twin sandbox for safe change trials.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/himanshu5trpth/parallel-universe",
+  "skills": [
+    "./skills/parallel",
+    "./skills/parallel-universe"
+  ],
+  "mcpServers": {
+    "parallel-universe": {
+      "command": "python3",
+      "args": ["-m", "parallel_universe.cli", "mcp"],
+      "env": {
+        "PYTHONPATH": "./src"
+      }
+    }
+  }
+}

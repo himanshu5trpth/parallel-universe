@@ -1,0 +1,11 @@
+{
+  "name": "sample-index-patch",
+  "description": "Add idempotency index to SQLite orders table.",
+  "replacements": [
+    {
+      "file": "service.py",
+      "old": "    conn.commit()\n    return conn",
+      "new": "    conn.execute(\"CREATE INDEX IF NOT EXISTS idx_orders_idem ON orders(idempotency_key)\")\n    conn.commit()\n    return conn"
+    }
+  ]
+}

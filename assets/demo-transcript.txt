@@ -1,0 +1,31 @@
+$ parallel --no-color doctor
+{
+  "status": "healthy",
+  "version": "0.1.0",
+  "python": "3.11.18",
+  "sqlite_version": "3.54.1",
+  "read_only_source": true,
+  "allow_live_promotion": false,
+  "min_fidelity_score": 0.8,
+  "quip": "Two universes ready. Reality remains on read-only probation."
+}
+
+$ parallel --no-color demo
+=== Parallel Universe Demo :: Twin Sandbox Ledger ===
+Mirror mir-247e11a2 | Fidelity: 1.000 (Reality Gap: 0.000, Stub Ratio: 0.25) [CERTIFIED]
+
+Branch: patch-a-indexed -> Verdict: [PASS]
+  Latency p50: 5.489 ms -> 1.277 ms (delta -4.212 ms, KS=0.429)
+  Invariants: exit=True schema=True state=True idempotency=True
+  Return Ticket: prop-688d21e2 | eligible=True | auto_promoted=False
+
+Branch: patch-b-broken-idem -> Verdict: [FAIL]
+  Latency p50: 5.489 ms -> 9.970 ms (delta +4.481 ms, KS=0.286)
+  Invariants: exit=True schema=True state=False idempotency=False
+  Reasons: state_snapshot_diverged (3 -> 5 rows); idempotency_invariant_broken: duplicate_created:k-100, duplicate_created:k-101, duplicate_rows_in_sqlite_state
+  Return Ticket: prop-1bdd2560 | eligible=False | auto_promoted=False
+
+Reality remained blissfully untouched. All temporary twin branches were cleaned up.
+
+$ parallel --format html --output dossier.html demo
+Wrote html output to dossier.html

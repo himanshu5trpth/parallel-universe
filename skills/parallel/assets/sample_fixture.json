@@ -1,0 +1,5 @@
+[
+  {"id": "req-1", "endpoint": "/health"},
+  {"id": "req-2", "endpoint": "/orders", "idempotency_key": "k-100", "item": "capacitor", "qty": 2},
+  {"id": "req-3", "endpoint": "/orders", "idempotency_key": "k-100", "item": "capacitor", "qty": 2}
+]

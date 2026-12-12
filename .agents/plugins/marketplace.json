@@ -1,0 +1,14 @@
+{
+  "name": "parallel-universe-antigravity",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "parallel-universe",
+      "source": "./",
+      "description": "Try the change somewhere reality cannot get hurt. Neurosymbolic digital-twin sandbox for safe change trials.",
+      "version": "0.1.0"
+    }
+  ]
+}

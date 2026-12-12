@@ -1,0 +1,32 @@
+{
+  "name": "parallel-universe",
+  "version": "0.1.0",
+  "description": "Try the change somewhere reality cannot get hurt. Neurosymbolic digital-twin sandbox for mirroring, fidelity checking, branching, replay trials, and gated rollout proposals.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/himanshu5trpth/parallel-universe",
+  "homepage": "https://github.com/himanshu5trpth/parallel-universe",
+  "keywords": [
+    "neurosymbolic-ai",
+    "digital-twin",
+    "sandbox-testing",
+    "canary-validation",
+    "mcp",
+    "json-ld"
+  ],
+  "skills": [
+    "./skills/parallel",
+    "./skills/parallel-universe"
+  ],
+  "mcpServers": {
+    "parallel-universe": {
+      "command": "python3",
+      "args": ["-m", "parallel_universe.cli", "mcp"],
+      "env": {
+        "PYTHONPATH": "./src"
+      }
+    }
+  }
+}
